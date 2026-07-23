@@ -1,0 +1,12 @@
+{
+  "name": "@tcm/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "node -e \"console.log('Tauri placeholder: wire this to apps/web when desktop work starts.')\""
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.6.2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@tcm/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "expo start",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@tcm/contracts": "workspace:*",
+    "expo": "^53.0.20",
+    "expo-router": "^5.1.4",
+    "expo-sqlite": "^15.2.12",
+    "react": "^19.0.0",
+    "react-native": "^0.79.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.8",
+    "typescript": "^5.9.2"
+  }
+}
